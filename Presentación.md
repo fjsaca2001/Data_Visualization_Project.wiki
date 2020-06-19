@@ -1,10 +1,4 @@
-# Universidad Técnica Particular de Loja
-## Programación avanzada - Proyecto Bimestral
-### Integrantes: 
-* Frank Saca
-* Royer Masache
-* Isaías Silva
-
+![](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/pr.PNG?raw=true)
 ***
 EL proyecto bimestral consta de dos partes: 
 1. Investigación acerca de BigData, apache Spark y EDA
