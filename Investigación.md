@@ -3,7 +3,7 @@
 Nacido en 2009 a través de un proyecto dentro de AMPLab en la Universidad de California, Berkeley, según Scott(2015) afirma que "Apache Spark es un motor, marco o infraestructura informática de clúster para el procesamiento de datos grandes de uso general y código abierto creado en torno a la velocidad, la facilidad y el análisis sofisticado"(p.07). Ofrece un  desempeño rápido ya que el almacenamiento de datos se gestiona en memoria por lo cual mejora el desempeño. También posee librerías SQL, computación gráfica y procesamiento de flujo que se pueden usar juntos en una aplicación; es compatible con las bases de datos de gráficos, análisis de transmisiones, aprendizaje automático, etc.
 
 
-Apache Spark utiliza la **evaluación perezosa**, lo que significa que no realizará ningún trabajo a menos que sea realmente necesario. Dicho enfoque permite evitar usos innecesarios de memoria y trabajar con Big Data, en otras palabras, una *transformación* se evalúa de forma perezosa y el trabajo real ocurre cuando se produce una acción.
+Apache Spark utiliza la **evaluación perezosa**, lo que significa que no realizará ningún trabajo a menos que sea realmente necesario. Dicho enfoque permite evitar usos innecesarios de memoria y trabajar con Big Data, en otras palabras, una *transformación* se evalúa de forma perezosa y el trabajo real ocurre cuando se produce una *acción*.
 
 ## ¿Qué hace Spark?
 Spark es capaz de manejar varios petabytes de datos a la vez, distribuidos en un grupo de miles de servidores físicos o virtuales que cooperan. Tiene un amplio conjunto de bibliotecas y API de desarrollador y admite lenguajes como Java, Python, R y Scala; su flexibilidad lo hace adecuado para una variedad de casos de uso. (McDonald, 2018, p.10)
