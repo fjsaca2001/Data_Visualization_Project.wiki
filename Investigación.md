@@ -4,6 +4,11 @@ Con el pasar de los años la tecnología ah ido evolucionando a gran escala, cre
 ![](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/Big-Data-em-supermercados_-mentalidade-para-conhecer-os-dados.jpg)
 
 Para entender qué significa realmente _**"big data"**_, resulta útil conocer ciertos antecedentes históricos. A continuación, ofrecemos la definición de [**Gartner**](https://www.gartner.com/en), de aproximadamente 2001 (y que continúa siendo la definición de referencia): Big data son datos que contienen una mayor variedad y que se presentan en volúmenes crecientes y a una velocidad superior. Esto se conoce como _"las tres V"_. Dicho de otro modo, el big data está formado por conjuntos de datos de mayor tamaño y más complejos, especialmente procedentes de nuevas fuentes de datos. Estos conjuntos de datos son tan voluminosos que el software de procesamiento de datos convencional sencillamente no puede gestionarlos. Sin embargo, estos volúmenes masivos de datos pueden utilizarse para abordar problemas empresariales que antes no hubiera sido posible solucionar. (Oracle España, s.f.)
+## "Las tres V"
+1. **Volumen**: Trabajar con grandes cantidades de datos los cuales pueden estar no estructurados.
+2. **Velocidad**: Tiempo en el que entran y procesan los datos.
+3. **Variedad**: Trabajar con distintos tipos de datos y no enfocarse solo en uno especifico.
+***
 # Apache Spark
 Nacido en 2009 a través de un proyecto dentro de AMPLab en la Universidad de California, Berkeley, según Scott(2015) afirma que "Apache Spark es un motor, marco o infraestructura informática de clúster para el procesamiento de datos grandes de uso general y código abierto creado en torno a la velocidad, la facilidad y el análisis sofisticado"(p.07). Ofrece un  desempeño rápido ya que el almacenamiento de datos se gestiona en memoria por lo cual mejora el desempeño. También posee librerías SQL, computación gráfica y procesamiento de flujo que se pueden usar juntos en una aplicación; es compatible con las bases de datos de gráficos, análisis de transmisiones, aprendizaje automático, etc.
 
@@ -37,6 +42,8 @@ Spark ha tenido un gran reconocimiento en el mundo de Big Data debido a su rendi
 Los componentes de Spark se muestran en la siguiente ilustración:
 
 ![](https://www.paradigmadigital.com/wp-content/uploads/2016/02/4-1.png)
+
+***
 
 # Análisis exploratorio de datos 
 El análisis exploratorio de datos (o estadística descriptiva) tiene por objetivo identificar las principales características de un conjunto de datos mediante un número reducido de gráficos o números. Los conjuntos de datos que vamos a considerar proceden de medir una o más variables en un conjunto de individuos. Para describir un conjunto de datos se comienza con un análisis individual de cada variable y posteriormente se estudian las relaciones entre variables.
@@ -123,7 +130,7 @@ Además, proporcionan información sobre:
 * La posición (mediana) y la dispersión (rango intercuartílico) de los datos.
 * La simetría de la distribución (comparamos el tamaño de las cajas).
 La existencia de datos que se desvían del patrón general (datos atípicos). 
-
+***
 # Bibliografía
 Scott, J. (2015). *Getting started with Apache Spark* [PDF file]. Holger Way, San Jose. Inception to Production. Recuperado de https://www.bigdata-toronto.com/2016/assets/getting_started_with_apache_spark.pdf
 
