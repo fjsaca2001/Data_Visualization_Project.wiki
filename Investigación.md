@@ -1,5 +1,40 @@
-# 1. Big data
-# 3. Análisis exploratorio de datos 
+# Big data
+# Big data
+# Apache Spark
+Nacido en 2009 a través de un proyecto dentro de AMPLab en la Universidad de California, Berkeley, según Scott(2015) afirma que "Apache Spark es un motor, marco o infraestructura informática de clúster para el procesamiento de datos grandes de uso general y código abierto creado en torno a la velocidad, la facilidad y el análisis sofisticado"(p.07). Ofrece un  desempeño rápido ya que el almacenamiento de datos se gestiona en memoria por lo cual mejora el desempeño. También posee librerías SQL, computación gráfica y procesamiento de flujo que se pueden usar juntos en una aplicación; es compatible con las bases de datos de gráficos, análisis de transmisiones, aprendizaje automático, etc.
+
+
+Apache Spark utiliza la **evaluación perezosa**, lo que significa que no realizará ningún trabajo a menos que sea realmente necesario. Dicho enfoque permite evitar usos innecesarios de memoria y trabajar con Big Data, en otras palabras, una *transformación* se evalúa de forma perezosa y el trabajo real ocurre cuando se produce una acción.
+
+## ¿Qué hace Spark?
+Spark es capaz de manejar varios petabytes de datos a la vez, distribuidos en un grupo de miles de servidores físicos o virtuales que cooperan. Tiene un amplio conjunto de bibliotecas y API de desarrollador y admite lenguajes como Java, Python, R y Scala; su flexibilidad lo hace adecuado para una variedad de casos de uso.(McDonald, 2018, p.10)
+
+Los casos típicos incluyen:
+* Procesamiento de flujo
+* Aprendizaje automático
+* Analítica interactiva
+* Integración de datos
+
+## Ventajas de utilizar Apache Spark
+* **Velocidad**: Es capaz de ejecutar de forma más rápida aplicaciones en memoria y HDD debido principalmente a la reducción del número de operaciones de lectura/escritura en el disco y al nuevo almacenamiento de datos de procesamiento intermedio en memoria.
+
+* **Potencia**: Permite realizar más operaciones tales como el procesamiento de streaming, cálculo de grafos, machine learning y análisis interactivos, pudiendo desplegar así proyectos con Big Data con menor presupuesto y soluciones más completas.
+
+* **Simplicidad**: Acceso a las capacidades de Spark a través de un conjunto de API enriquecidas, todas diseñadas específicamente para interactuar con datos, mismas que están bien documentadas y estructuradas, siendo así sencillo para los científicos de datos y desarrolladores trabajar.
+
+* **Soporte**: Admite una gran variedad de lenguajes de programación.
+
+* **Escalabilidad**: Brinda la posibilidad de ir incrementando el clúster a medida que se van necesitando más recursos.
+
+## Componentes de Spark
+
+Spark ha tenido un gran reconocimiento en el mundo de Big Data debido a su rendimiento computacional y a su amplia variedad de librerías. Por ello, una de sus características más reconocibles es ser una plataforma de plataformas, es decir, "todo en uno". (García, s.f., p.06)
+
+Los componentes de Spark se muestran en la siguiente ilustración:
+
+![](https://www.paradigmadigital.com/wp-content/uploads/2016/02/4-1.png)
+
+# Análisis exploratorio de datos 
 El análisis exploratorio de datos (o estadística descriptiva) tiene por objetivo identificar las principales características de un conjunto de datos mediante un número reducido de gráficos o números. Los conjuntos de datos que vamos a considerar proceden de medir una o más variables en un conjunto de individuos. Para describir un conjunto de datos se comienza con un análisis individual de cada variable y posteriormente se estudian las relaciones entre variables.
 
 Se suele comenzar con representaciones gráficas y posteriormente se calculan resúmenes numéricos.
@@ -85,4 +120,10 @@ Además, proporcionan información sobre:
 * La simetría de la distribución (comparamos el tamaño de las cajas).
 La existencia de datos que se desvían del patrón general (datos atípicos). 
 
+# Bibliografía:
+Scott, J. (2015). *Getting started with Apache Spark* [PDF file]. Holger Way, San Jose. Inception to Production. Recuperado de https://www.bigdata-toronto.com/2016/assets/getting_started_with_apache_spark.pdf
+
+McDonald, C. (2018). *Getting Started with Apache Spark from Inception to Production* (Second Edition) [PDF file]. Santa Clara. Inception to Production. Recuperado de https://mapr.com/ebook/getting-started-with-apache-spark-v2/assets/Spark2018eBook.pdf
+
+García, P. (s.f). *APACHE-SPARK - Big Data* [archivo PDF]. n/a. Recuperado de http://informatica.gonzalonazareno.org/proyectos/2016-17/Apache_spark-alejandro_palomino.pdf
 
