@@ -1,4 +1,9 @@
 # Big Data
+![https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/Big-Data-em-supermercados_-mentalidade-para-conhecer-os-dados.jpg](Big Data)
+
+Con el pasar de los años la tecnología ah ido evolucionando a gran escala, creando programas los cuales pueden estar a nivel mundial como es el caso de 
+[_**Google**_](https://www.google.com/) con [**_YouTube_**](https://www.youtube.com/), y una gran cadena de aplicaciones que esta posee. Es importante saber que al ser usuarios generamos datos dentro de esa aplicación. Al ser cien usuarios no afectara al sistema, pero si son miles o millones, fue ahí cuando la necesidad de trabajar con grandes cantidades de datos lo cual se denomino **Big Data**
+
 # Apache Spark
 Nacido en 2009 a través de un proyecto dentro de AMPLab en la Universidad de California, Berkeley, según Scott(2015) afirma que "Apache Spark es un motor, marco o infraestructura informática de clúster para el procesamiento de datos grandes de uso general y código abierto creado en torno a la velocidad, la facilidad y el análisis sofisticado"(p.07). Ofrece un  desempeño rápido ya que el almacenamiento de datos se gestiona en memoria por lo cual mejora el desempeño. También posee librerías SQL, computación gráfica y procesamiento de flujo que se pueden usar juntos en una aplicación; es compatible con las bases de datos de gráficos, análisis de transmisiones, aprendizaje automático, etc.
 
