@@ -6,7 +6,7 @@ Nacido en 2009 a través de un proyecto dentro de AMPLab en la Universidad de Ca
 Apache Spark utiliza la **evaluación perezosa**, lo que significa que no realizará ningún trabajo a menos que sea realmente necesario. Dicho enfoque permite evitar usos innecesarios de memoria y trabajar con Big Data, en otras palabras, una *transformación* se evalúa de forma perezosa y el trabajo real ocurre cuando se produce una acción.
 
 ## ¿Qué hace Spark?
-Spark es capaz de manejar varios petabytes de datos a la vez, distribuidos en un grupo de miles de servidores físicos o virtuales que cooperan. Tiene un amplio conjunto de bibliotecas y API de desarrollador y admite lenguajes como Java, Python, R y Scala; su flexibilidad lo hace adecuado para una variedad de casos de uso.(McDonald, 2018, p.10)
+Spark es capaz de manejar varios petabytes de datos a la vez, distribuidos en un grupo de miles de servidores físicos o virtuales que cooperan. Tiene un amplio conjunto de bibliotecas y API de desarrollador y admite lenguajes como Java, Python, R y Scala; su flexibilidad lo hace adecuado para una variedad de casos de uso. (McDonald, 2018, p.10)
 
 Los casos típicos incluyen:
 * Procesamiento de flujo
