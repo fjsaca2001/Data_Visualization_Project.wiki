@@ -1,4 +1,4 @@
-# Big data
+# Big Data
 # Apache Spark
 Nacido en 2009 a través de un proyecto dentro de AMPLab en la Universidad de California, Berkeley, según Scott(2015) afirma que "Apache Spark es un motor, marco o infraestructura informática de clúster para el procesamiento de datos grandes de uso general y código abierto creado en torno a la velocidad, la facilidad y el análisis sofisticado"(p.07). Ofrece un  desempeño rápido ya que el almacenamiento de datos se gestiona en memoria por lo cual mejora el desempeño. También posee librerías SQL, computación gráfica y procesamiento de flujo que se pueden usar juntos en una aplicación; es compatible con las bases de datos de gráficos, análisis de transmisiones, aprendizaje automático, etc.
 
@@ -119,7 +119,7 @@ Además, proporcionan información sobre:
 * La simetría de la distribución (comparamos el tamaño de las cajas).
 La existencia de datos que se desvían del patrón general (datos atípicos). 
 
-# Bibliografía:
+# Bibliografía
 Scott, J. (2015). *Getting started with Apache Spark* [PDF file]. Holger Way, San Jose. Inception to Production. Recuperado de https://www.bigdata-toronto.com/2016/assets/getting_started_with_apache_spark.pdf
 
 McDonald, C. (2018). *Getting Started with Apache Spark from Inception to Production* (Second Edition) [PDF file]. Santa Clara. Inception to Production. Recuperado de https://mapr.com/ebook/getting-started-with-apache-spark-v2/assets/Spark2018eBook.pdf
