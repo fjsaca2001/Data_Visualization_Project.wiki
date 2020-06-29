@@ -145,4 +145,4 @@ García, P. (s.f). *APACHE-SPARK - Big Data* [archivo PDF]. n/a. Recuperado de h
 
 Oracle España. (s.f.). Obtenido de https://www.oracle.com/es/big-data/what-is-big-data.html
 
-Araneda P. (2019). [Online]. Recuperado de https://www.rpubs.com/paraneda/analisis_exploratorio#:~:text=El%20objetivo%20de%20realizar%20un,tipo%20de%20an%C3%A1lisis%20m%C3%A1s%20detallado.
+Araneda P. (2019). [Online].*Análisis exploratorio* Recuperado de https://www.rpubs.com/paraneda/analisis_exploratorio#:~:text=El%20objetivo%20de%20realizar%20un,tipo%20de%20an%C3%A1lisis%20m%C3%A1s%20detallado.
