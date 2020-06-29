@@ -46,7 +46,12 @@ Los componentes de Spark se muestran en la siguiente ilustración:
 ***
 
 # Análisis exploratorio de datos 
-El análisis exploratorio de datos (o estadística descriptiva) tiene por objetivo identificar las principales características de un conjunto de datos mediante un número reducido de gráficos o números. Los conjuntos de datos que vamos a considerar proceden de medir una o más variables en un conjunto de individuos. Para describir un conjunto de datos se comienza con un análisis individual de cada variable y posteriormente se estudian las relaciones entre variables.
+
+El objetivo de realizar un análisis exploratorio consiste en examinar los datos en base a su distribución, características antes de realizar alguna técnica estadística. (Araneda, P., 2019)
+
+El objetivo principal es entender los datos y sus variables antes de acometer algún tipo de análisis más detallado.
+
+Detectar fallas en el diseño de los datos o en la recolección y aplicado a datos univariantes o multivariantes.
 
 Se suele comenzar con representaciones gráficas y posteriormente se calculan resúmenes numéricos.
 
@@ -139,3 +144,5 @@ McDonald, C. (2018). *Getting Started with Apache Spark from Inception to Produc
 García, P. (s.f). *APACHE-SPARK - Big Data* [archivo PDF]. n/a. Recuperado de http://informatica.gonzalonazareno.org/proyectos/2016-17/Apache_spark-alejandro_palomino.pdf
 
 Oracle España. (s.f.). Obtenido de https://www.oracle.com/es/big-data/what-is-big-data.html
+
+Araneda P. (2019). [Online]. Recuperado de https://www.rpubs.com/paraneda/analisis_exploratorio#:~:text=El%20objetivo%20de%20realizar%20un,tipo%20de%20an%C3%A1lisis%20m%C3%A1s%20detallado.
