@@ -59,6 +59,25 @@ Los componentes de Spark se muestran en la siguiente ilustración:
 ![](https://www.paradigmadigital.com/wp-content/uploads/2016/02/4-1.png)
 
 ***
+Tal como lo establece (Ilabaca, 2015), Apache Spark se compone de:
+* **Apache Spark Core**
+
+Es el motor general básico para la plataforma Spark en el que se basan todas las demás funcionalidades.
+* **Spark SQL**
+
+Es un segmento sobre Spark Core que presenta otra abstracción de información llamada *SchemaRDD*, un módulo de procesamiento de datos estructurados y semi-estructurados para transformar y realizar operaciones sobre los RDD o los DataFrames.
+
+* **Spark Streaming**
+
+Módulo que permite la ingesta de datos en tiempo real, utiliza la capacidad de programación rápida de Spark Core para realizar Streaming Analytics.
+
+* **MLlib (Machine Learning Library**
+
+Es una librería o estructura de aprendizaje automático que contiene y permite, de forma amigable, utilizar numerosos algoritmos de clusterización, clasificación, regresión, etc. 
+
+* **GraphX**
+
+Es un marco distribuido de procesamiento de gráficos de Spark; permite crear operaciones con grafos, con sus nodos y aristas.
 
 # Análisis exploratorio de datos 
 
@@ -157,6 +176,8 @@ Scott, J. (2015). *Getting started with Apache Spark* [PDF file]. Holger Way, Sa
 McDonald, C. (2018). *Getting Started with Apache Spark from Inception to Production* (Second Edition) [PDF file]. Santa Clara. Inception to Production. Recuperado de https://mapr.com/ebook/getting-started-with-apache-spark-v2/assets/Spark2018eBook.pdf
 
 García, P. (s.f). *APACHE-SPARK - Big Data* [archivo PDF]. n/a. Recuperado de http://informatica.gonzalonazareno.org/proyectos/2016-17/Apache_spark-alejandro_palomino.pdf
+
+Ilabaca, S.(2015). Apache Spark. Las Condes, Chile: *Analytics10*. Recuperado de https://www.analytics10.com/que-es-apache-spark/
 
 Oracle España. (s.f.). Obtenido de https://www.oracle.com/es/big-data/what-is-big-data.html
 
