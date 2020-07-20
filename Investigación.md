@@ -79,9 +79,16 @@ Es una librería o estructura de aprendizaje automático que contiene y permite,
 
 Es un marco distribuido de procesamiento de gráficos de Spark; permite crear operaciones con grafos, con sus nodos y aristas.
 
+## Spark DataFrame
+
+Un DataFrame es una abstracción de datos organizados en filas y columnas escritas. Es similar a los datos encontrados en bases de datos relacionales basadas en SQL. Es ampliamente utilizado y útil para procesos de procesamiento complejos que hacen uso de la felixibilidad de su esquema y las operaciones basadas en SQL. (Paula, s.f, p.46)
+
+Hay muchas formas de crear DataFrames, se pueden crear a partir de listas locales, RDD distribuidos o lectura de fuentes de datos así como sentencias tales como *toDF* o *createDataFrame*
+
+
 # Análisis exploratorio de datos 
 
-El objetivo de realizar un análisis exploratorio consiste en examinar los datos en base a su distribución, características antes de realizar alguna técnica estadística. (Araneda, P., 2019)
+El objetivo de realizar un análisis exploratorio consiste en examinar los datos en base a su distribución, características antes de realizar alguna técnica estadística. (Araneda, 2019)
 
 El objetivo principal es entender los datos y sus variables antes de acometer algún tipo de análisis más detallado.
 
@@ -177,7 +184,9 @@ McDonald, C. (2018). *Getting Started with Apache Spark from Inception to Produc
 
 García, P. (s.f). *APACHE-SPARK - Big Data* [archivo PDF]. n/a. Recuperado de http://informatica.gonzalonazareno.org/proyectos/2016-17/Apache_spark-alejandro_palomino.pdf
 
-Ilabaca, S.(2015). Apache Spark. Las Condes, Chile: *Analytics10*. Recuperado de https://www.analytics10.com/que-es-apache-spark/
+Ilabaca, S. (2015). Apache Spark. Las Condes, Chile: *Analytics10*. Recuperado de https://www.analytics10.com/que-es-apache-spark/
+
+Paula, D. (s.f). *APRENDIZAJE apache-spark* [archivo PDF]. n/a. Recuperado de https://riptutorial.com/es/apache-spark/example/32406/spark-dataframe-explicado
 
 Oracle España. (s.f.). Obtenido de https://www.oracle.com/es/big-data/what-is-big-data.html
 
