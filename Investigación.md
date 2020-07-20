@@ -8,7 +8,22 @@ Para entender qué significa realmente _**"big data"**_, resulta útil conocer c
 1. **Volumen**: Trabajar con grandes cantidades de datos los cuales pueden estar no estructurados.
 2. **Velocidad**: Tiempo en el que entran y procesan los datos.
 3. **Variedad**: Trabajar con distintos tipos de datos y no enfocarse solo en uno especifico.
-***
+## ¿Cómo funciona Big Data?
+1. **Integrar:** "Trata de incorporar los datos, procesarlos y asegurarse de que estén formateados y disponibles de tal forma que los analistas empresariales puedan empezar a utilizarlos."
+2. **Gestionar:** Requiere ser almacenado es por eso que se puede optar por la nube o servidores u optar por ambos, En la actualidad se esta haciendo más famoso el uso de la nube ya que permite usar recursos según se necesite.
+3. **Analizar:** La inversión en big data se rentabiliza en cuanto se analizan y utilizan los datos. Adquiera una nueva claridad con un análisis visual de sus diversos conjuntos de datos. Continúe explorando los datos para realizar nuevos descubrimientos.
+## Empresas que usan Big Data
+1. [AMAZON](https://www.amazon.com/s?me=A3ACUPJ4C2HX16)
+2. [NETFLIX](https://www.netflix.com/ec/)
+3. [APPLE](https://www.apple.com/)
+4. [COCA-COLA](https://www.coca-cola.com/)
+5. [STARBUCKS](https://www.starbucks.com/)
+
+En la actualidad es fácil determinar cual es el lenguaje de programación mas usado para el manejo de datos. Existen muchos lenguajes que se enfocan en esto, pero la mayoría de programadores y analistas de datos optan por usar [Python](https://www.python.org/), al ser un lenguaje de alto nivel, fácil de usar y multiplataforma se ah convertido en el favorito de profesionales y personas que empiezan a programar.
+
+![Python for bid data](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/Python-Big-Data.jpg)
+
+*** 
 # Apache Spark
 Nacido en 2009 a través de un proyecto dentro de AMPLab en la Universidad de California, Berkeley, según Scott(2015) afirma que "Apache Spark es un motor, marco o infraestructura informática de clúster para el procesamiento de datos grandes de uso general y código abierto creado en torno a la velocidad, la facilidad y el análisis sofisticado"(p.07). Ofrece un  desempeño rápido ya que el almacenamiento de datos se gestiona en memoria por lo cual mejora el desempeño. También posee librerías SQL, computación gráfica y procesamiento de flujo que se pueden usar juntos en una aplicación; es compatible con las bases de datos de gráficos, análisis de transmisiones, aprendizaje automático, etc.
 
