@@ -19,7 +19,7 @@ Para entender qué significa realmente _**"big data"**_, resulta útil conocer c
 4. [COCA-COLA](https://www.coca-cola.com/)
 5. [STARBUCKS](https://www.starbucks.com/)
 
-En la actualidad es fácil determinar cual es el lenguaje de programación mas usado para el manejo de datos. Existen muchos lenguajes que se enfocan en esto, pero la mayoría de programadores y analistas de datos optan por usar [Python](https://www.python.org/), al ser un lenguaje de alto nivel, fácil de usar y multiplataforma se ah convertido en el favorito de profesionales y personas que empiezan a programar.
+En la actualidad es fácil determinar cual es el lenguaje de programación mas usado para el manejo de datos. Existen muchos lenguajes que se enfocan en esto, pero la mayoría de programadores y analistas de datos optan por usar [Python](https://www.python.org/), al ser un lenguaje de alto nivel, fácil de usar y multiplataforma, se ah convertido en el favorito de profesionales y personas que empiezan a programar.
 
 ![Python for bid data](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/Python-Big-Data.jpg)
 
