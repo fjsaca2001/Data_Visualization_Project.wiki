@@ -171,13 +171,16 @@ Son las medidas de dispersión más utilizadas.
 
 **La desviación típica** es una medida que ofrece información sobre la dispersión media de una variable y es siempre mayor o igual que cero.
 
-## **Diagramas de Cajas**
+ ## **Gráficos:**
 
-Los diagramas de cajas son especialmente útiles para comparar varios conjuntos de datos.
-Además, proporcionan información sobre:
-* La posición (mediana) y la dispersión (rango intercuartílico) de los datos.
-* La simetría de la distribución (comparamos el tamaño de las cajas).
-La existencia de datos que se desvían del patrón general (datos atípicos). 
+ * - Las opciones del Diagrama de caja se utilizan sólo cuando se han seleccionado varias variables dependientes. Por defecto, se presentan en gráficos distintos las variables dependientes seleccionadas, y para cada una de ellas, en el mimo gráfico, las cajas de los distintos grupos definidos por el factor. 
+
+ * - Las alternativas de Descriptivos son el gráfico de tallo y hojas, activado por defecto, y el histograma. Estos gráficos se elaboran por separado para todos los grupos definidos para cada una de las variables dependientes.
+
+ * - Si se activa la opción Gráficos con pruebas de normalidad se obtienen para cada una de las variables dependientes y para cada uno de los grupos el correspondiente gráfico Q-Q Normal y el gráfico Q-Q Normal sin tendencia. Estos gráficos permiten comprobar si las poblaciones de las que se han extraído las muestras presentan distribución normal. El Q-Q Normal presenta simultáneamente para cada elemento el valor observado y el valor esperado bajo el supuesto de normalidad. Si los datos proceden de una distribución normal los puntos aparecen agrupados en torno a la línea recta esperada. El Q-Q Normal sin tendencia se basa en las diferencias entre los valores observados y los valores esperados bajo la hipótesis de normalidad. Si estas diferencias se distribuyen aleatoriamente alrededor del eje de abscisas puede suponerse que la hipótesis de normalidad es sostenible. 
+ 
+* - La opción Dispersión por nivel con prueba de Levene, activando No transformados, permite contrastar la hipótesis de igualdad de varianza para los grupos definidos por un factor.
+
 ***
 # Bibliografía
 Scott, J. (2015). *Getting started with Apache Spark* [PDF file]. Holger Way, San Jose. Inception to Production. Recuperado de https://www.bigdata-toronto.com/2016/assets/getting_started_with_apache_spark.pdf
