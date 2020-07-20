@@ -88,6 +88,8 @@ Hay muchas formas de crear DataFrames, se pueden crear a partir de listas locale
 
 # Análisis exploratorio de datos 
 
+![](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/eda.png?raw=true)
+
 El objetivo de realizar un análisis exploratorio consiste en examinar los datos en base a su distribución, características antes de realizar alguna técnica estadística. (Araneda, 2019)
 
 El objetivo principal es entender los datos y sus variables antes de acometer algún tipo de análisis más detallado.
