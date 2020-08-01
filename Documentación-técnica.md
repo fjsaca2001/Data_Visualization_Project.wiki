@@ -30,3 +30,8 @@ Para finalizar la carga, se procede a enviar la dirección de la ubicación del 
 
 `.csv("Dirección")`
 
+`val data = spark.read
+                 .option("inferSchema", "true")
+                 .option("header", "true")
+                 .option("header", "true")
+                 .csv("Dirección")`
