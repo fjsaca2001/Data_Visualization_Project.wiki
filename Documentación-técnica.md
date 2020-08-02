@@ -30,8 +30,11 @@ Para finalizar la carga, se procede a enviar la dirección de la ubicación del 
 
 `.csv("Dirección")`
 
-`val data = spark.read
-                 .option("inferSchema", "true")
-                 .option("header", "true")
-                 .option("header", "true")
-                 .csv("Dirección")`
+Al tener claro cada función que nos ofrece _Spark_ procedemos a crear la sentencia de código que nos quedara algo así: 
+
+```scala
+val data = spark.read.option("inferSchema", "true")
+                     .option("header", "true")
+                     .option("header", "true")
+                     .csv("C:\\users\\user\\Documentos\\data.csv")
+```
