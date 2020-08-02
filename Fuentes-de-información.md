@@ -8,6 +8,6 @@
 
 **Fuente: asd**
 ### Datos para el EDA
-**Descargar: asd**
+**Descargar:** [DatosENEMDU.csv](https://www.mediafire.com/file/ojwxw7o76w2fsda/file)
 
 **Fuente: asd***
