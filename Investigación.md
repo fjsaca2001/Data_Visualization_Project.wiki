@@ -12,6 +12,33 @@ Para entender qué significa realmente _**"big data"**_, resulta útil conocer c
 1. **Integrar:** "Trata de incorporar los datos, procesarlos y asegurarse de que estén formateados y disponibles de tal forma que los analistas empresariales puedan empezar a utilizarlos."
 2. **Gestionar:** Requiere ser almacenado es por eso que se puede optar por la nube o servidores u optar por ambos, En la actualidad se esta haciendo más famoso el uso de la nube ya que permite usar recursos según se necesite.
 3. **Analizar:** La inversión en big data se rentabiliza en cuanto se analizan y utilizan los datos. Adquiera una nueva claridad con un análisis visual de sus diversos conjuntos de datos. Continúe explorando los datos para realizar nuevos descubrimientos.
+
+## Tipos de Big Data
+
+Los "Grandes datos" se los puede clasificar por procedencia y estructura
+
+**_Según Procedencia, los datos pueden llegar desde distintas fuentes como:_**
+
+* **Web y Redes Sociales:** información disponible en Internet como contenido Web, generada por los usuarios en su actividad en las redes sociales o información de búsquedas en buscadores.
+
+* **Machine-to-Machine (M2M):** datos generados a partir de la comunicación entre sensores inteligentes integrados en objetos de uso cotidiano.
+
+* **Transacciones:** incluye registros de facturación, llamadas o transacciones entre cuentas.
+
+* **Biométricos:** datos generados por tecnología de identificación de personas mediante reconocimiento facial, de huellas dactilares o mediante información genética.
+
+* **Generados por personas:** a través de correos electrónicos, servicios de mensajería o grabaciones de llamadas.
+
+* **Generados por organizaciones tanto públicas como privadas:** datos relacionados con el medioambiente, estadísticas gubernamentales sobre población y economía, historiales clínicos electrónicos, etc.
+
+**_Según su estructura, los datos puede ser:_**
+
+* **Estructurados:** datos que tienen definidos su formato, tamaño y longitud, como las base de datos relacionales o Data Warehouse.
+
+* **Semiestructurados:** datos almacenados según una cierta estructura flexible y con metadatos definidos, como XML y HTML, JSON, y las hojas de cálculo (CSV, Excel).
+
+* **No estructurados:** datos sin formato específico, como ficheros de texto (Word, PDF, correos electrónicos) o contenido multimedia (audio, vídeo, o imágenes).
+
 ## Empresas que usan Big Data
 1. [AMAZON](https://www.amazon.com/s?me=A3ACUPJ4C2HX16)
 2. [NETFLIX](https://www.netflix.com/ec/)
