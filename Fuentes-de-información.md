@@ -1,5 +1,5 @@
 # Datos usados para el análisis exploratorio de datos 
-En los siguientes enlaces se puede acceder a la descarga de los datos 
+
 ### Códigos y nombres de provincias del Ecuador
 **Descargar:** [Provincias.csv](https://www.mediafire.com/file/qdormjgqpw7kknl/file)
 
