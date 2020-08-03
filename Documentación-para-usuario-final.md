@@ -4,22 +4,22 @@ En esta sección se presentan los resultados obtenidos a partir de los análisis
 ## Explicación de los resultados obtenidos en base a las preguntas planteadas
 Las preguntas planteadas se presentan a continuación y los resultados obtenidos se presentan mediante gráficas, facilitando la interpretación de los mismos y reflejando el uso correcto de las herramientas utilizadas.
 
-* ¿Cuál es la frecuencia de hombres y mujeres existentes en las distintas categorías de nivel de estudio?
+* ¿Cuál es la frecuencia de hombres y mujeres existentes en las distintas categorías de ramas de actividad?
 ¿Cómo se obtuvo?
 
-Se parte de la lectura los datos y analizar las columnas con las que vamos a trabajar, en este caso, la rama actividad fue la seleccionada y después relacionada con loslos valores del género, hombre y mujer respectivamente. Los datos se cuentan mediante las funcionen que brindan las herramientas utilizadas y se ordenan para poder representar la gráfica.
+Se parte de la lectura los datos y analizar las columnas con las que vamos a trabajar, en este caso, la rama actividad fue la seleccionada y después relacionada con loslos valores del género, hombre y mujer respectivamente. Los datos se cuentan mediante las funcionen que brindan las herramientas utilizadas y se ordenan para poder representar la gráfica. Es importante resaltar las diferencias de valores en cuanto a numero de trabajadores en las distintas ramas de actividad y deducir varias conclusiones. 
 ![](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/v1.jpeg)
 * ¿Cuál es la actividad a la que se dedican las personas que son de etnia "Indígena"?
 
-Analizamos las columnas con las que vamos a trabajar, seleccionamos solo las filas cuyo valor es Indígena, los agrupamos por la rama de actividad y los contamos. Para visualizar mejor lo ordenamos de manera descendente.
+Analizamos las columnas con las que vamos a trabajar, seleccionamos solo las filas cuyo valor es Indígena, los agrupamos por la rama de actividad y los contamos. Para visualizar mejor lo ordenamos de manera descendente. Se investigo esto ya que la raza Indígena es muy criticada. Se considero importante hablar de ella.
 ![](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/v2.jpeg)
 * ¿Cuál es la media de edad en cada área?
 
-Para esta pregunta identificamos las columnas, sacamos la mediana de la edad y como nos daba un decimal la redondeamos. Para la presentación la ordenamos por la media de la edad
+Para esta pregunta identificamos las columnas, sacamos la mediana de la edad y como nos daba un decimal la redondeamos. Para la presentación la ordenamos por la media de la edad. Debemos tener en cuenta que para entrar a un trabajo estable en su gran mayoría te piden años de experiencia por eso calcularemos una medie de edad para cada rama.
 ![](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/v3.jpeg)
 * ¿Cuál es el cambio de sueldo según los años en la rama A. Agricultura, ganadería caza y silvicultura y pesca?
 
-Enfocándonos en la columna rama actividad y descartando las que no sean A. Agricultura, ganadería caza, silvicultura y pesca. los agrupamos por el año y dividimos por genero para tener dos gráficas. Ordenamos por el año para una mejor apreciación.
+Enfocándonos en la columna rama actividad y descartando las que no sean A. Agricultura, ganadería caza, silvicultura y pesca. los agrupamos por el año y dividimos por genero para tener dos gráficas. Ordenamos por el año para una mejor apreciación. Los ingresos son muy importantes y es necesario ver como se ah ido cambiando con el paso de los años
 ![](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/v4.jpeg)
 * ¿Cuántas personas que trabajan en la rama de Actividades profesionales, científicas y técnicas poseen una instrucción Superior Universitario?
 
@@ -38,17 +38,17 @@ Para obtener este planteamiento, se relacionó las 3 variables necesarias para c
 
 Tan simple y preciso como se plantea, es importante conocer la cantidad de personas que trabajan en cada provincia dentro de esta rama para así conocer los picos más altos y más bajos de esta rama. Para ello basta con seleccionar la rama deseada y relacionarla mediante una agrupación con la provincia, de tal manera que al momento de contar los valores, estos estén  relacionados con cada una de las 24 provincias existentes dentro de nuestros datos.
 ![](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/v8.jpeg)
-* ¿Cuál es el número de personas que pertencen a la rama Agricultura, ganadería, caza, silvicultura y pesca dentro de la provincia de Loja?
+* ¿Cuál es el número de personas que pertenecen a la rama Agricultura, ganadería, caza, silvicultura y pesca dentro de la provincia de Loja?
  
-Se lee el archivo que contiene la información con la que se trabajará, se agrupan los datos según el año y según el estado civil de la persona, para después mostrar los máximos ingresos laborales según el estado civil de las personas ordenándolos según cada año y así presentarlos en gráficas.
+Es importante saber la producción en nuestra ciudad en cuanto a la agricultura es por eso que Se lee el archivo que contiene la información con la que se trabajará, se agrupan los datos según el año y según el estado civil de la persona, para después mostrar los máximos ingresos laborales según el estado civil de las personas ordenándolos según cada año y así presentarlos en gráficas.
 ![](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/v9.jpeg)
 * ¿Cuál es la edad mínima para trabajar en la rama de Información y comunicación?
 
-Se lee el archivo que contiene la información con la que se trabajará, luego agrupamos los datos según el año y según el género de la persona, para que muestre los máximos ingresos laborales que tienen las personas según su género y se los ordena acorde a cada año para así presentarlos en la gráfica.
+Al ser un tema muy interesante para algunas personas que les apasiona esta rama podemos deducir un cierto rango de edad. Se lee el archivo que contiene la información con la que se trabajará, luego agrupamos los datos según el año y según el género de la persona, para que muestre los máximos ingresos laborales que tienen las personas según su género y se los ordena acorde a cada año para así presentarlos en la gráfica.
 ![](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/v10.jpeg)
 * ¿Cuántas mujeres pertenencen a la rama de Transporte y almacenamiento?
 
-Se lee el archivo que contiene la información con la que se trabajará, luego seleccionamos la columna de etnias e ingresos laborales, al ingreso le sacaremos promedio y se lo ordenará de forma descendente para finalmente presentarlo en una gráfica.
+Las mujeres han sufrido mucho abuso por parte del sexo opuesto es por eso que determinaremos si eso sigue sucediendo o no. Se lee el archivo que contiene la información con la que se trabajará, luego seleccionamos la columna de etnias e ingresos laborales, al ingreso le sacaremos promedio y se lo ordenará de forma descendente para finalmente presentarlo en una gráfica.
 ![](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/v11.jpeg)
 * ¿Cuántos trabajadores hubo dentro del área Actividades financieras y de seguros en el año 2015?
 
