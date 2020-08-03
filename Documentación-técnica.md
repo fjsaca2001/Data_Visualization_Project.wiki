@@ -230,15 +230,6 @@ Para ello creamos una variable que recibirá a nuestro DataFrame y con el uso de
 val quantity = finalData.select("rama", "nombreProvincia").where($"rama" === "13 - M. Actividades profesionales, científicas y técnicas")
 quantity.groupBy("nombreProvincia").count().sort(desc("count")).show(24)
 ```
-
-**Visualización 5**
-
-
-
-**Visualización 6**
-**Visualización 7**
-**Visualización 8**
-
 **Análisis 9**
 
 De igual manera, podemos conocer un valor específico.
@@ -261,7 +252,7 @@ val minEdad = finalData.select("edad").where($"rama" === "10 - J. Información y
 minEdad.select(min("edad")).show()
 ```
 
-** Análisis 11**
+**Análisis 11**
 
 Primero llamamos a la data _"finalData"_ en donde se encuentra toda la información para la consulta, luego con el `.select()`, seleccionamos la columna "género" en la que usamos un `.where()` que trabaja como un condicional en donde se verifica que la "rama" sea igual a "transporte y almacenamiento" y a la vez con el `&&` verificamos que el "género" sea igual a "mujer", finalmente usamos el `.count()` que nos devuelve los datos de nuestra consulta.
 
