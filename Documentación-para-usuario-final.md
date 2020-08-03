@@ -6,6 +6,7 @@ Las preguntas planteadas se presentan a continuación y los resultados obtenidos
 
 * ¿Cuál es la frecuencia de hombres y mujeres existentes en las distintas categorías de nivel de estudio?
 ¿Cómo se obtuvo?
+
 Se parte de la lectura los datos y analizar las columnas con las que vamos a trabajar, en este caso, la rama actividad fue la seleccionada y después relacionada con loslos valores del género, hombre y mujer respectivamente. Los datos se cuentan mediante las funcionen que brindan las herramientas utilizadas y se ordenan para poder representar la gráfica.
 
 * ¿Cuál es la actividad a la que se dedican las personas que son de etnia "Indígena"?
