@@ -368,3 +368,61 @@ Con el `val` se crea la variable "etnias" que es igual a _"finalData"_ en donde 
 val ingresoRama = finalData.groupBy("rama").pivot("genero").max("ingreso").orderBy("rama")
 z.show(ingresoRama)
 ```
+## 6. Trabajando con MySQL
+También podemos trabajar con MySQL y realizar una serie de consultas. Para ello primero debemos crear una vista temporal para poder acceder a sus columnas.
+```mysql
+finalData.createOrReplaceTempView("MySQLTable")
+```
+Ahora con la ayuda de `spark.sql()` podemos realizar las consultas tal como se realizan si solo estuviéramos con MySQL
+### Promedio de edad de toda la encuesta
+Como estamos usando MySQL tenemos funciones propias del lenguaje que nos servirán, tales como `select()` que sirve para proyectar solo ciertas columnas, `AVG()`que sirve para calcular el promedio y el `from` que tenemos que indicarle la tabla de la que vamos a realizar la consulta. Con la ayuda del `.show()` podemos presentar los resultados.
+```mysql
+spark.sql("""
+    SELECT AVG(ms.edad)
+    FROM MySQLTable ms
+    """).show()
+```
+### Consulta que devuelve el número de hombres y mujeres casados a los 18 años
+Para esta consulta usaremos `COUNT()` que permitirá contar todas las filas según lo que vayamos a agrupar `group By()`, además, vamos a descartar algunas opciones lo cual se hace con la ayuda de un `WHERE()` y se procede a presentar. 
+```mysql
+spark.sql("""
+    SELECT count(*), ms.genero
+    FROM MySQLTable ms
+    WHERE ms.estado = '1 - Casado(a)' AND ms.edad = 18
+    GROUP BY ms.genero
+    """).show()
+```
+
+### Consulta que devuelve el número de hombres y mujeres que tienen un Post-grado dentro de cada provincia
+En esta columna hemos agregado una nueva función que es `order By()` que nos permite ordenar los valores.
+```mysql
+spark.sql("""
+    SELECT COUNT(*), ms.genero, ms.nombreProvincia
+    FROM MySQLTable ms
+    WHERE instruccion = '10 - Post-grado'
+    GROUP BY ms.genero, ms.nombreProvincia
+    ORDER BY ms.nombreProvincia 
+    """).show(48, false)
+```
+### Consulta que devuelve el número de hombres y mujeres que tienen un Post-grado dentro de cada provincia
+Al igual que la consulta anterior se han aplicado las mismas funciones pero con diferentes objetivos.
+```mysql
+spark.sql("""
+    SELECT COUNT(*), ms.genero, ms.nombreProvincia
+    FROM MySQLTable ms
+    WHERE instruccion = '10 - Post-grado'
+    GROUP BY ms.genero, ms.nombreProvincia
+    ORDER BY ms.nombreProvincia 
+    """).show(48, false)
+```
+### Consulta que devuelve el número total de desempleados por cada provincia
+Para esta consulta usamos una función `LIKE "%Desempleo%"` la cual nos dice: todas las columnas que tengan en algún lado la palabra Desempleo, Donde `%` significa: cualquier carácter antes o después, según se lo aplique. 
+```mysql
+spark.sql("""
+    SELECT ms.nombreProvincia, COUNT(*)
+    FROM MySQLTable ms
+    WHERE ms.condicion LIKE '%Desempleo%'
+    GROUP BY ms.nombreProvincia
+    ORDER BY 2 DESC
+    """).show(24, false)
+```
