@@ -80,7 +80,6 @@ Al tener claro cada función que nos ofrece _Spark_ procedemos a crear la senten
 ```
 ### 2.2 Lectura del DataFrame de Provincias
 Como en nuestro _DataFrame_ tenemos códigos en las columnas de provincias es complicado trabajar con esos datos, es por eso que se ah obtenido otro documento el cual cuenta con dos columnas(Código de Provincia Y Nombre de Provincia). Como son solo dos columnas podemos inferir el esquema para ahorrar código.
-### 2.3 Lectura del DataFrame de Cantones
 ```scala
 val province = spark
   .read
@@ -89,3 +88,14 @@ val province = spark
   .option("delimiter","\t")
   .csv("/Users/rjmasache/Documents/course4/pAdvance/secondPeriod/project/provincias.csv")
 ```
+### 2.3 Lectura del DataFrame de Cantones
+También tenemos el mismo problema del punto anterior pero ahora aplicado a los cantones, Entonces: 
+```scala
+val canton = spark
+  .read
+  .option("InferSchema","true")
+  .option("header","true")
+  .option("delimiter","\t")
+  .csv("/Users/rjmasache/Documents/course4/pAdvance/secondPeriod/project/cantones.csv")
+```
+
