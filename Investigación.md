@@ -2,7 +2,8 @@
 Con el pasar de los años la tecnología ah ido evolucionando a gran escala, creando programas los cuales pueden estar a nivel mundial como es el caso de 
 [_**Google**_](https://www.google.com/) con [**_YouTube_**](https://www.youtube.com/), y una gran cadena de aplicaciones que esta posee. Es importante saber que al ser usuarios generamos datos dentro de esa aplicación. Al ser cien usuarios no afectara al sistema, pero si son miles o millones, fue ahí cuando la necesidad de trabajar con grandes cantidades de datos lo cual se denomino **Big Data**
 
-<a href="url"><img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/Big-Data-em-supermercados_-mentalidade-para-conhecer-os-dados.jpg" height="300" width="600" ></a>
+
+<img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/big-data-graphic-transparent.png?raw=true" align="left" height="400" width="500" >
 
 Para entender qué significa realmente _**"big data"**_, resulta útil conocer ciertos antecedentes históricos. A continuación, ofrecemos la definición de [**Gartner**](https://www.gartner.com/en), de aproximadamente 2001 (y que continúa siendo la definición de referencia): Big data son datos que contienen una mayor variedad y que se presentan en volúmenes crecientes y a una velocidad superior. Esto se conoce como _"las tres V"_. Dicho de otro modo, el big data está formado por conjuntos de datos de mayor tamaño y más complejos, especialmente procedentes de nuevas fuentes de datos. Estos conjuntos de datos son tan voluminosos que el software de procesamiento de datos convencional sencillamente no puede gestionarlos. Sin embargo, estos volúmenes masivos de datos pueden utilizarse para abordar problemas empresariales que antes no hubiera sido posible solucionar. (Oracle España, s.f.)
 ## "Las tres V"
@@ -10,9 +11,29 @@ Para entender qué significa realmente _**"big data"**_, resulta útil conocer c
 2. **Velocidad**: Tiempo en el que entran y procesan los datos.
 3. **Variedad**: Trabajar con distintos tipos de datos y no enfocarse solo en uno especifico.
 ## ¿Cómo funciona Big Data?
+
 1. **Integrar:** "Trata de incorporar los datos, procesarlos y asegurarse de que estén formateados y disponibles de tal forma que los analistas empresariales puedan empezar a utilizarlos."
 2. **Gestionar:** Requiere ser almacenado es por eso que se puede optar por la nube o servidores u optar por ambos, En la actualidad se esta haciendo más famoso el uso de la nube ya que permite usar recursos según se necesite.
 3. **Analizar:** La inversión en big data se rentabiliza en cuanto se analizan y utilizan los datos. Adquiera una nueva claridad con un análisis visual de sus diversos conjuntos de datos. Continúe explorando los datos para realizar nuevos descubrimientos.
+
+## Análisis de datos en Big Data
+
+<img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/analisis.png?raw=true" height="400" width="800" >
+
+_**Esta compuesto por las siguientes fases**_
+
+* **Obtención de datos:** partiendo de las fuentes de datos y tipos de datos.
+
+* **Procesado de datos:** separación, agrupación, filtrado.
+
+* **Limpieza de datos:** eliminar duplicados, errores.
+
+* **Análisis exploratorio de datos:** tendencias, histogramas para detectar grupos, gráficos
+
+* **Modelado y algoritmos:** datos estadísticos (medias, modas, desviaciones, máximos, mínimos), regresión, pruebas-t y pruebas-z.
+
+* **Producto de datos:** aplicación a medida, documento Excel, PowerBI, Reporting Services, informe QlikView, PeriscopeData, etc.
+Comunicación / visualización de datos: informes por audiencia (comerciales, marketing, estrategia, dirección, técnicos, etc).
 
 ## Tipos de Big Data
 
@@ -46,16 +67,19 @@ Los "Grandes datos" se los puede clasificar por procedencia y estructura
 3. [APPLE](https://www.apple.com/)
 4. [COCA-COLA](https://www.coca-cola.com/)
 5. [STARBUCKS](https://www.starbucks.com/)
+*** 
+
+<img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/python.png?raw=true" align="left" height="80" width="160" >
+
 
 En la actualidad es fácil determinar cual es el lenguaje de programación mas usado para el manejo de datos. Existen muchos lenguajes que se enfocan en esto, pero la mayoría de programadores y analistas de datos optan por usar [Python](https://www.python.org/), al ser un lenguaje de alto nivel, fácil de usar y multiplataforma, se ah convertido en el favorito de profesionales y personas que empiezan a programar.
 
-<a href="url"><img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/python.png?raw=true" height="300" width="600" ></a>
-
 *** 
+
 # Apache Spark
 Nacido en 2009 a través de un proyecto dentro de AMPLab en la Universidad de California, Berkeley, según Scott(2015) afirma que "Apache Spark es un motor, marco o infraestructura informática de clúster para el procesamiento de datos grandes de uso general y código abierto creado en torno a la velocidad, la facilidad y el análisis sofisticado"(p.07). Ofrece un  desempeño rápido ya que el almacenamiento de datos se gestiona en memoria por lo cual mejora el desempeño. También posee librerías SQL, computación gráfica y procesamiento de flujo que se pueden usar juntos en una aplicación; es compatible con las bases de datos de gráficos, análisis de transmisiones, aprendizaje automático, etc.
 
-<a href="url"><img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/sparkk.png?raw=true" height="300" width="600" ></a>
+<img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/spark.png?raw=true" align="left" height="80" width="160" >
 
 Apache Spark utiliza la **evaluación perezosa**, lo que significa que no realizará ningún trabajo a menos que sea realmente necesario. Dicho enfoque permite evitar usos innecesarios de memoria y trabajar con Big Data, en otras palabras, una *transformación* se evalúa de forma perezosa y el trabajo real ocurre cuando se produce una *acción*.
 
@@ -117,7 +141,7 @@ Hay muchas formas de crear DataFrames, se pueden crear a partir de listas locale
 
 # Análisis exploratorio de datos 
 
-<a href="url"><img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/eda.png?raw=true" height="300" width="600" ></a>
+<img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/eda.png?raw=true" height="300" width="600" >
 
 El objetivo de realizar un análisis exploratorio consiste en examinar los datos en base a su distribución, características antes de realizar alguna técnica estadística. (Araneda, 2019)
 
@@ -156,9 +180,11 @@ La distribución de una variable viene determinada por los valores que toma esa 
 **Su forma:** por ejemplo, la simetría, es decir, si los valores se reparten de la misma forma a uno y otro lado del centro.
 
 ## **Histogramas**
-
 * Se divide el rango de los datos en un número adecuado de intervalos.
 * Sobre cada intervalo se dibuja un rectángulo cuya ´área es proporcional a la frecuencia (relativa o absoluta) de datos en el intervalo.
+
+<img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/histograma2.gif?raw=true" align="right" height="350" width="600" >
+
 
 ## **Aspectos a tener en cuenta para interpretar un histograma**
 
