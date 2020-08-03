@@ -9,7 +9,7 @@ Como podemos visualizar nuestras columnas, podemos crear una estructura propia p
 ```scala
 import org.apache.spark.sql.types._
 ```
-Una vez importada la librería, podemos usar la funcion _"StructType"_ para poder armar nuestra estructura y _"Array"_ para crear un arreglo de _"StructField"_, donde podremos colocar el nombre de nuestra columna, el tipo de dato y un valor **_True_** o **_False_** que nos servirá para saber si la columna puede tener valores nulos, Ahora procedemos a crear nuestro esquema, el cual nos quedara de la siguiente manera: 
+Una vez importada la librería, podemos usar la funcion `StructType` para poder armar nuestra estructura y `Array` para crear un arreglo de `StructField`, donde podremos colocar el nombre de nuestra columna, el tipo de dato y un valor **_True_** o **_False_** que nos servirá para saber si la columna puede tener valores nulos, Ahora procedemos a crear nuestro esquema, el cual nos quedara de la siguiente manera: 
 ```scala
 val dataSchema = StructType(
     Array(
@@ -43,13 +43,13 @@ Para realizar el análisis respectivo (EDA) al [dataset](https://www.deustoforma
 val data = spark 
 ```
 
-Se utiliza un método llamado *.read* que, valga la redundancia, leerá un archivo .csv que se le enviará posteriormente.
+Se utiliza un método llamado `.read` que, valga la redundancia, leerá un archivo .csv que se le enviará posteriormente.
 ```scala 
 .read 
 ```
 
 
-Luego, llamamos a la funcion *.schema* al que se le enviarán la estructura ya creada en el punto anterior :
+Luego, llamamos a la funcion `.schema` al que se le enviarán la estructura ya creada en el punto anterior :
 ```scala 
 .schema(dataSchema)
 ```
@@ -59,7 +59,7 @@ La segunda opción le indicará y/o afirmará a la variable que el archivo posee
 ```scala
 .option("header", "true")
 ```
-La tercera opción indicará a la variable que las columnas presentes en el archivo están delimitadas por medio de un caracter específico (para nuestro caso es un delimitador de tabulación "\t"):
+La tercera opción indicará a la variable que las columnas presentes en el archivo están delimitadas por medio de un carácter específico (para nuestro caso es un delimitador de tabulación "\t"):
 ```scala
 .option("delimiter", "\t")
 ```
@@ -106,5 +106,64 @@ Para poder unir nuestros documentos _apache_ nos brinda funciones que nos ayudar
 ```scala
 val innerProvince = data.join(province, data("provincia") === province("codigoProvincia"), "inner")
 ```
-Como podemos observar en el codigo anterior vamos a unir los nombres de las provincias a nuestro DataFrame principal teniendo en cuanta que esto se hará con el código de cada provincia para evitar la inconsistencia de datos.
+Como podemos observar en el código anterior vamos a unir los nombres de las provincias al nuevo DataFrame _"innerProvince"_ teniendo en cuenta que esto se hará con el código de cada provincia para evitar la inconsistencia de datos.
 
+Ahora como también se menciono que teníamos cantones se aplicara el mismo código con la diferencia que nuestro principal sera _"innerProvince"_ de las columnas y se almacenara en _"innerCanton"_.
+```scala
+val innerCanton = innerProvince.join(canton, innerProvince("canton") === canton("codigoCanton"), "inner")
+```
+
+Ahora tenemos un DataFrame con los nombres de provincias y cantones, pero tenemos dos columnas que ya no usaremos es por eso que mejor sera borrarlas para que no ocupen espacio. Es por eso que ahora usaremos una función llamada `.drop` la cual recibirá de parámetros las columnas que deseamos eliminar y la almacenaremos en una nueva variable llamada _"finalData"_.
+```scala
+val finalData = innerCanton.drop("provincia", "canton")
+```
+## 4. Análisis de los Datos
+Como ya hemos obtenido un DataFrame ordenado y con datos que son útiles. Ahora podemos realizar consultas y determinar resultados. Para eso tenemos una serie de funciones que nos ayudaran.
+
+Si tienes conocimientos en SQL este te sera muy familiar ya que no se diferencian mucho las consultas SQL con las que realizaremos aquí.
+
+Para poder partir con la explicación veremos este ejemplo: 
+```scala
+finalData.where($"rama" === "16 - P. Enseñanza" && $"etnia" === "1 - Indígena").groupBy("etnia").count().show()
+```
+Como podemos observar el código anterior, primero llamamos a todos los datos en nuestro caso _"finalData"_ posterior usamos un `.where()` al que le enviaremos una operación ya sea de comparación, igualdad, etc. En nuestro caso vamos a comparar si la columna "rama" es "P. Enseñanza". También podemos agregar varias operaciones. Lo cual hacemos con en operador _AND_ que en _spark_ es `&&` y agregamos la nueva condición. Cambien tenemos la función `.groupBy()` que nos permite agrupar varios  datos que se relacionan en este caso por la "etnia" ya que existen personas con la misma etnia y para que esta funciones debe estar de la mano de un `.count()`, el cual permite contar cuantos registros tenemos por grupo y finalmente procedemos a presentar el resultado con la función `.show`.
+```scala
+finalData.where($"genero" === "2 - Mujer" && $"rama" === "06 - F. Construcción").count()
+```
+Ahora bien aplicamos las mismas funciones pero con diferentes columnas cabe recalcar que se explico en el anterior que la función `.count()`, si puede ir solo no como el `.groupBy()`.
+
+Ahora podemos encontrar una nueva función `.select()` que se usa para proyectar columnas. Aquí podemos determinar que columnas queremos presentar. Después de haber hecho también el `.where` lo guardamos en una variable para poder usar una nueva función la cual va dentro del `.select()` y es la media que en _spark_ es `mean()`. Calculara la media de los valores que le enviemos. 
+```scala
+val mediaEdadNE = finalData.select("edad").where($"rama" === "22 - No especificado")
+mediaEdadNE.select(mean("edad")).show()
+```
+Poco a poco vamos avanzando el análisis y aparecen nuevas funciones, También podemos encontrar valores mínimos y máximos como observamos en el siguiente ejemplo, que al obtener un como resultado de una consulta un conjunto de datos podemos aplicarles dos funciones `min()` y `max()`. Pero el resultado de la cabecera se vera feo es por eso que también podemos colocar alias a las cabeceras y esto se hace gracias a la funcion `.as ("")`. Se debe tener cuidado porque esta solo funciona en el `.select()`.
+```scala
+val sueldo = finalData.select("ingreso").where($"rama" === "01 - A. Agricultura, ganadería caza y silvicultura y pesca")
+sueldo.select(min("ingreso") as ("Sueldo mínimo"), max("ingreso") as ("Sueldo máximo")).show()
+```
+# Royer Tu Parte Aquí
+
+Se llama a la data _"finalData"_ en donde se encuentra toda la información para la consulta, luego se usa un `.where()` que trabaja como un condicional en el que verificamos que la "rama" sea igual a la columna de "agricultura, ganadería, caza y silvicultura" y a la vez con el `&&` verificamos que la "provincia" sea igual a "Loja", cuando cumple esta relación, se usa el `.groupBy()` que agrupara los datos de acuerdo a la Provincia, luego llamamos al `count()` que nos devuelve los datos de nuestra consulta y finalmente el `.show()` para presentar la consulta, teniendo en cuenta que también puede recibir parámetros en este caso un Booleano que permitirá ver todo el contenido de la fila.
+
+```scala
+finalData.where($"rama" === "01 - A. Agricultura, ganadería caza y silvicultura y pesca" && $"nombreProvincia" === "Loja")
+         .groupBy("nombreProvincia").count().show(false)
+
+```
+Se usa el `val` para crear una nueva variable _"minEdad"_, la que contiene la data _"finalData"_ en donde se encuentra toda la información para la consulta, después con el `.select()` seleccionamos la columna a trabajar que en este caso es la de "edad", luego se usa el `.where()` que trabaja como un condicional en donde se verifica que la "rama" sea igual a la columna de "información y comunicación", finalmente hacemos llamado a la variable creada anteriormente en la que nuevamente se llama a la columna edad pero aplicando la función `min()` para presentar el valor mínimo y con el `.show()` mostramos la consulta.
+
+```scala
+val minEdad = finalData.select("edad").where($"rama" === "10 - J. Información y comunicación")
+minEdad.select(min("edad")).show()
+```
+Primero llamamos a la data _"finalData"_ en donde se encuentra toda la información para la consulta, luego con el `.select()`, seleccionamos la columna "género" en la que usamos un `.where()` que trabaja como un condicional en donde se verifica que la "rama" sea igual a "transporte y almacenamiento" y a la vez con el `&&` verificamos que el "género" sea igual a "mujer", finalmente usamos el `.count()` que nos devuelve los datos de nuestra consulta.
+```scala
+finalData.select("genero").where($"rama" === "08 - H. Transporte y almacenamiento" && $"genero" === "2 - Mujer" ).count()
+```
+Primero llamamos a la data _"finalData_" en donde se encuentra toda la información para la consulta, luego con el `.select()`, seleccionamos la columna a trabajar que es "anio", luego aplicamos el `.where()` que trabaja como un condicional en donde se verifica que la "rama" sea igual a "actividades financieras y de seguros" y a la vez con el `&&` verificamos que el "anio" sea igual a "2015", una vez echas las comparaciones se usa el `.count()` que nos devolverá los datos de la consulta realizada.
+```scala
+finalData.select("anio").where($"rama" === "11 - K. Actividades financieras y de seguros" && $"anio" === "2015").count()
+```
+## 5. Análisis y Visualización 
+Una vez 
