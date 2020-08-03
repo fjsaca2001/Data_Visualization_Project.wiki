@@ -69,7 +69,7 @@ Los "Grandes datos" se los puede clasificar por procedencia y estructura
 5. [STARBUCKS](https://www.starbucks.com/)
 *** 
 
-<img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/python.png?raw=true" align="left" height="80" width="160" >
+<img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/python.png?raw=true" align="left" height="90" width="160" >
 
 
 En la actualidad es fácil determinar cual es el lenguaje de programación mas usado para el manejo de datos. Existen muchos lenguajes que se enfocan en esto, pero la mayoría de programadores y analistas de datos optan por usar [Python](https://www.python.org/), al ser un lenguaje de alto nivel, fácil de usar y multiplataforma, se ah convertido en el favorito de profesionales y personas que empiezan a programar.
