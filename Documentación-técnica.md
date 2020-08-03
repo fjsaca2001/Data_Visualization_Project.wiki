@@ -166,4 +166,45 @@ Primero llamamos a la data _"finalData_" en donde se encuentra toda la informaci
 finalData.select("anio").where($"rama" === "11 - K. Actividades financieras y de seguros" && $"anio" === "2015").count()
 ```
 ## 5. Análisis y Visualización 
-Una vez 
+Una vez que ya sabemos como hacer consultas podemos proceder a realizar gráficas y ocupar nuevas funciones.
+En el siguiente ejemplo se esta usando _"Apache-Zeppelin"_ ya que es fácil de graficar solo debemos agregar `z.show("consulta")`. Pero también podemos ver que existe una nueva función que es `.pivot()` la cual nos permite dividir los valores de la columna para tener una mejor legibilidad 
+```scala
+z.show(finalData.groupBy("rama").pivot("genero").count().orderBy("rama"))
+```
+Así podemos graficar nuestras consultas en diferentes graficos, otro ejemplo también tenemos: 
+```scala
+val actividad = finalData.where($"etnia" === "1 - Indígena").groupBy("rama").count.orderBy($"count".desc)
+z.show(actividad.select($"rama" as ("Actividad"), $"count" as ("Total")));
+```
+Existen un sin numero de funciones para análisis de datos en el siguiente ejemplo veremos otras. Como podemos observar tenemos `.agg()` que nos permite agregar columnas o realizar operaciones, en este caso esta sacando la media con el `.mean()` al sacar la media y como es una edad solo puede ser entero es por eso que se aplica la función `.round()` que redondeara nuestro numero para posterior aplicarle un `.cast()` que es como hacer un traspaso de tipo.
+```scala
+val meanEdad = finalData.groupBy("rama").agg(round(mean("edad")).cast(IntegerType)).orderBy("CAST(round(avg(edad), 0) AS INT)")
+z.show(meanEdad.select($"rama" as ("Actividad"), $"CAST(round(avg(edad), 0) AS INT)" as ("Edad Media")));
+```
+Podemos mezclar las funciones según nuestra conveniencia teniendo en cuenta la aplicación de las mismas. Otro ejemplo: 
+```scala
+z.show(data.where($"rama" === "01 - A. Agricultura, ganadería caza y silvicultura y pesca")
+    .groupBy("anio").pivot("genero").agg(round(avg("ingreso")).cast(IntegerType)).orderBy("anio"));
+```
+# Royer Tu Parte Aquí x2
+
+Con el `val` se crea la variable "maxIngreso" que es igual a _"finalData"_ en donde se encuentra toda la información para la consulta, luego agrupamos con el `.gropuBy()` según la columna "anio" y con el `.pivot()` separamos los valores de la columna "estado", después usamos la función `.max()` que presenta el valor máximo y hacemos llamado a la columna "ingreso" para luego ordenar de nuevo con el `.orderBy()` según "anio", finalmente con la función `z.show()` hacemos llamado a la variable "maxIngreso" y nos presentara la gráfica de la consulta.
+```scala
+val maxIngreso = finalData.groupBy("anio").pivot("estado").max("ingreso").orderBy("anio")
+z.show(maxIngreso)
+```
+Con el `val` se crea la variable "maxGenero" que es igual a _"finalData"_ en donde se encuentra toda la información para la consulta, luego agrupamos con el `.gropuBy()` según la columna "anio"  y con el `.pivot()` relacionamos la columna "género", luego usamos la función `.max` que presenta el valor máximo según la columna "ingreso" para luego ordenar otra vez según "anio", finalmente con la función `z.show()` hacemos llamado a la variable "maxGenero" y nos presentara la gráfica de la consulta
+```scala
+val maxGenero = finalData.groupBy("anio").pivot("genero").max("ingreso").orderBy("anio")
+z.show(maxGenero)
+```
+Con el `val` se crea la variable "etnias" que es igual a _"finalData"_ en donde se encuentra toda la información para la consulta, luego con la función `.select`, seleccionamos la columnas "etnia" e "ingreso" a las que gracias al `.groupBy()` se las agrupara según la columna "etnia" para luego aplicar un `.avg()` que sirve para calcular el promedio de la columna "ingreso" y se usa el `.sort()` para ordenar la columna "ingreso", pero aplicando la función `desc`, para que se presente en orden descendente finalmente con la función `z.show()` hacemos llamado a la variable "etnias" y nos presentara la gráfica de la consulta
+```scala
+val etnias = finalData.select($"etnia", $"ingreso").groupBy("etnia").avg("ingreso").sort(desc("avg(ingreso)"))
+z.show(etnias)
+```
+Con el `val` se crea la variable "etnias" que es igual a _"finalData"_ en donde se encuentra toda la información para la consulta, luego agrupamos con el `.gropuBy()` según la columna "rama"  y con el `.pivot()` relacionamos la columna "género", luego usamos la función `.max` que presenta el valor máximo según la columna "ingreso" para luego ordenar los datos según la columna "rama", finalmente con la función `z.show()` hacemos llamado a la variable "ingresoRama" y nos presentara la gráfica de la consulta.
+```scala
+val ingresoRama = finalData.groupBy("rama").pivot("genero").max("ingreso").orderBy("rama")
+z.show(ingresoRama)
+```
