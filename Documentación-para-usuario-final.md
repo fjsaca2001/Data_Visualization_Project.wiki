@@ -38,19 +38,29 @@ Para obtener este planteamiento, se relacionó las 3 variables necesarias para c
 
 Tan simple y preciso como se plantea, es importante conocer la cantidad de personas que trabajan en cada provincia dentro de esta rama para así conocer los picos más altos y más bajos de esta rama. Para ello basta con seleccionar la rama deseada y relacionarla mediante una agrupación con la provincia, de tal manera que al momento de contar los valores, estos estén  relacionados con cada una de las 24 provincias existentes dentro de nuestros datos.
 ![](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/v8.jpeg)
-* ¿Cuál es el número de personas que pertenecen a la rama Agricultura, ganadería, caza, silvicultura y pesca dentro de la provincia de Loja?
+* ¿Cuál es el ingreso laboral máximo de las personas según su estado civil?
  
 Es importante saber la producción en nuestra ciudad en cuanto a la agricultura es por eso que Se lee el archivo que contiene la información con la que se trabajará, se agrupan los datos según el año y según el estado civil de la persona, para después mostrar los máximos ingresos laborales según el estado civil de las personas ordenándolos según cada año y así presentarlos en gráficas.
+
+La importancia de esta consulta es para conocer si en el ingreso laboral existe una igualdad según el género de la persona, para lo que se obtuvo, que las personas de sexo masculino generan más ingresos en los últimos 5 años a excepción del 2016 y conforme avanzan los años, la igualdad se va dando poco a poco.
+
 ![](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/v9.jpeg)
-* ¿Cuál es la edad mínima para trabajar en la rama de Información y comunicación?
+* ¿Cuál es el ingreso laboral máximo de las personas según su género?
 
 Al ser un tema muy interesante para algunas personas que les apasiona esta rama podemos deducir un cierto rango de edad. Se lee el archivo que contiene la información con la que se trabajará, luego agrupamos los datos según el año y según el género de la persona, para que muestre los máximos ingresos laborales que tienen las personas según su género y se los ordena acorde a cada año para así presentarlos en la gráfica.
+
+La importancia de esta consulta es para conocer si en el ingreso laboral existe una igualdad según el género de la persona, para lo que se obtuvo, que las personas de sexo masculino generan más ingresos en los últimos 5 años a excepción del 2016 y conforme avanzan los años, la igualdad se va dando poco a poco.
+
 ![](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/v10.jpeg)
-* ¿Cuántas mujeres pertenencen a la rama de Transporte y almacenamiento?
+* ¿Cuál es el promedio de ingreso laboral de las personas según su etnia?
 
 Las mujeres han sufrido mucho abuso por parte del sexo opuesto es por eso que determinaremos si eso sigue sucediendo o no. Se lee el archivo que contiene la información con la que se trabajará, luego seleccionamos la columna de etnias e ingresos laborales, al ingreso le sacaremos promedio y se lo ordenará de forma descendente para finalmente presentarlo en una gráfica.
+
+Esta consulta es relevante dado que en nuestro país existen muchas etnias y estas son parte de nuestros orígenes entonces sacamos un promedio de los ingresos laborales de cada una de las etnias, aunque en los resultados se obtuvo que los que generan más ingresos están definidos como "otros" por lo que quedaría en primer lugar las personas de etnia blanca y en último lugar las personas de etnia indígena.
 ![](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/v11.jpeg)
-* ¿Cuántos trabajadores hubo dentro del área Actividades financieras y de seguros en el año 2015?
+* ¿Cual es el ingreso labora máximo de las personas según su genero en las distintas ramas?
 
 Se lee el archivo que contiene la información con la que se trabajará, se lo agrupa según las distintas ramas de las personas y según su género, después se saca el máximo ingreso laboral y los ordenamos acorde a cada rama, así obtenemos los valores y los graficamos.
+
+Esta consulta es importante porque es más amplia a una realizada anteriormente en la que obtenemos datos de los ingresos laborales de personas según su género pero en cada rama que esta registra, para lo que se obtuvo que en unas lideran el género masculino y en otras el género femenino, lo que debería darse por paridad, para que exista la igualdad de género en el ámbito laboral.
 ![](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/v12.jpeg)
