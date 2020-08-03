@@ -65,6 +65,7 @@ La tercera opción indicará a la variable que las columnas presentes en el arch
 ```
 Para finalizar la carga, se procede a enviar la dirección de la ubicación del archivo, sea absoluta o relativa, mediante el uso de la siguiente sentencia:
 ```scala
+//Se debe tener en cuenta que la dirección cambia según el S.O. que uses
 .csv("Dirección/Documento.csv")
 ```
 ### 2.1 Lectura del DataFrame Principal
@@ -86,7 +87,7 @@ val province = spark
   .option("InferSchema","true")
   .option("header","true")
   .option("delimiter","\t")
-  .csv("/Users/rjmasache/Documents/course4/pAdvance/secondPeriod/project/provincias.csv")
+  .csv("/Users/User/Documents/Datos_ENEMDU_PEA_v2.csv")
 ```
 ### 2.3 Lectura del DataFrame de Cantones
 También tenemos el mismo problema del punto anterior pero ahora aplicado a los cantones, Entonces: 
@@ -96,6 +97,9 @@ val canton = spark
   .option("InferSchema","true")
   .option("header","true")
   .option("delimiter","\t")
-  .csv("/Users/rjmasache/Documents/course4/pAdvance/secondPeriod/project/cantones.csv")
+  .csv("/Users/User/Documents/Datos_ENEMDU_PEA_v2.csv")
 ```
-
+## 3. Unión de los DataFrames
+Como en el punto 2 explicamos que tenemos documentos separados. Llega el momento de unirlos para poder trabajar mejor con los datos y obtener respuestas eficientes.
+ 
+Para poder unir nuestros documentos _apache_ nos brinda funciones que nos ayudaran y simplifican el trabajo. Primero usamos 
