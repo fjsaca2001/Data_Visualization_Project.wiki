@@ -1,7 +1,8 @@
 # Big Data
 Con el pasar de los años la tecnología ah ido evolucionando a gran escala, creando programas los cuales pueden estar a nivel mundial como es el caso de 
 [_**Google**_](https://www.google.com/) con [**_YouTube_**](https://www.youtube.com/), y una gran cadena de aplicaciones que esta posee. Es importante saber que al ser usuarios generamos datos dentro de esa aplicación. Al ser cien usuarios no afectara al sistema, pero si son miles o millones, fue ahí cuando la necesidad de trabajar con grandes cantidades de datos lo cual se denomino **Big Data**
-![](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/Big-Data-em-supermercados_-mentalidade-para-conhecer-os-dados.jpg)
+
+<a href="url"><img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/Big-Data-em-supermercados_-mentalidade-para-conhecer-os-dados.jpg" height="300" width="600" ></a>
 
 Para entender qué significa realmente _**"big data"**_, resulta útil conocer ciertos antecedentes históricos. A continuación, ofrecemos la definición de [**Gartner**](https://www.gartner.com/en), de aproximadamente 2001 (y que continúa siendo la definición de referencia): Big data son datos que contienen una mayor variedad y que se presentan en volúmenes crecientes y a una velocidad superior. Esto se conoce como _"las tres V"_. Dicho de otro modo, el big data está formado por conjuntos de datos de mayor tamaño y más complejos, especialmente procedentes de nuevas fuentes de datos. Estos conjuntos de datos son tan voluminosos que el software de procesamiento de datos convencional sencillamente no puede gestionarlos. Sin embargo, estos volúmenes masivos de datos pueden utilizarse para abordar problemas empresariales que antes no hubiera sido posible solucionar. (Oracle España, s.f.)
 ## "Las tres V"
@@ -48,12 +49,13 @@ Los "Grandes datos" se los puede clasificar por procedencia y estructura
 
 En la actualidad es fácil determinar cual es el lenguaje de programación mas usado para el manejo de datos. Existen muchos lenguajes que se enfocan en esto, pero la mayoría de programadores y analistas de datos optan por usar [Python](https://www.python.org/), al ser un lenguaje de alto nivel, fácil de usar y multiplataforma, se ah convertido en el favorito de profesionales y personas que empiezan a programar.
 
-![Python for bid data](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/Python-Big-Data.jpg)
+<a href="url"><img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/python.png?raw=true" height="300" width="600" ></a>
 
 *** 
 # Apache Spark
 Nacido en 2009 a través de un proyecto dentro de AMPLab en la Universidad de California, Berkeley, según Scott(2015) afirma que "Apache Spark es un motor, marco o infraestructura informática de clúster para el procesamiento de datos grandes de uso general y código abierto creado en torno a la velocidad, la facilidad y el análisis sofisticado"(p.07). Ofrece un  desempeño rápido ya que el almacenamiento de datos se gestiona en memoria por lo cual mejora el desempeño. También posee librerías SQL, computación gráfica y procesamiento de flujo que se pueden usar juntos en una aplicación; es compatible con las bases de datos de gráficos, análisis de transmisiones, aprendizaje automático, etc.
 
+<a href="url"><img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/sparkk.png?raw=true" height="300" width="600" ></a>
 
 Apache Spark utiliza la **evaluación perezosa**, lo que significa que no realizará ningún trabajo a menos que sea realmente necesario. Dicho enfoque permite evitar usos innecesarios de memoria y trabajar con Big Data, en otras palabras, una *transformación* se evalúa de forma perezosa y el trabajo real ocurre cuando se produce una *acción*.
 
@@ -115,7 +117,7 @@ Hay muchas formas de crear DataFrames, se pueden crear a partir de listas locale
 
 # Análisis exploratorio de datos 
 
-![](https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/eda.png?raw=true)
+<a href="url"><img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/eda.png?raw=true" height="300" width="600" ></a>
 
 El objetivo de realizar un análisis exploratorio consiste en examinar los datos en base a su distribución, características antes de realizar alguna técnica estadística. (Araneda, 2019)
 
