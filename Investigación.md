@@ -141,7 +141,7 @@ Hay muchas formas de crear DataFrames, se pueden crear a partir de listas locale
 
 # Análisis exploratorio de datos 
 
-<img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/eda.png?raw=true" height="300" width="600" >
+<img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/eda.png?raw=true" align="right" height="300" width="500" >
 
 El objetivo de realizar un análisis exploratorio consiste en examinar los datos en base a su distribución, características antes de realizar alguna técnica estadística. (Araneda, 2019)
 
@@ -197,17 +197,22 @@ La distribución de una variable viene determinada por los valores que toma esa 
 * En torno a que valor aproximado están centrados los datos?
 * ¿Están muy dispersos los datos en torno a este centro?
 
-## **Medidas numéricas de posición: la media aritmética**
+## **Medidas numéricas de posición**
 
-La medida de posición más conocida es la media aritmética o promedio de los datos
+<img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/medidas.png?raw=true"  height="300" width="500" >
 
-Algunas propiedades:
 
-* La suma de las desviaciones a la media siempre es igual a cero:
-* Si la distribución es muy asimétrica, la media puede distorsionar nuestra percepción de como son los datos.
-* La media es muy sensible a la existencia de datos atípicos en los datos.
+## **La moda**
+La moda es el valor con mayor frecuencia en una de las distribuciones de datos. Esto va en forma de una columna cuando encontremos dos modas, es decir, dos datos que tengan la misma frecuencia absoluta máxima.
 
-## **Medidas numéricas de posición: la mediana**
+_**Sus principales propiedades son:**_
+
+* Cálculo sencillo.
+* Interpretación muy clara.
+* Al depender sólo de las frecuencias, puede calcularse para variables cualitativas. Es por ello el parámetro más utilizado cuando al resumir una población no es posible realizar otros cálculos, por ejemplo, cuando se enumeran en medios periodísticos las características más frecuentes de determinado sector social.
+
+
+## **La mediana**
 
 Una medida alternativa de posición es la mediana.
 
@@ -218,15 +223,29 @@ Una medida alternativa de posición es la mediana.
 
 La mediana es más robusta que la media, pero hace un uso menos eficiente de la información contenida en los datos.
 
-## **Medidas de dispersión: la varianza y la desviación típica**
+## **La media aritmética**
 
+La medida de posición más conocida es la media aritmética o promedio de los datos
+
+Algunas propiedades:
+
+* La suma de las desviaciones a la media siempre es igual a cero:
+* Si la distribución es muy asimétrica, la media puede distorsionar nuestra percepción de como son los datos.
+* La media es muy sensible a la existencia de datos atípicos en los datos.
+
+## **Medidas de dispersión: la varianza y la desviación típica**
 Son las medidas de dispersión más utilizadas.
+
+<img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/dispersion.JPG?raw=true"  height="200" width="300" >
+
 
 **La varianza** es el promedio de las desviaciones al cuadrado de los datos a su media.
 
 **La desviación típica** es una medida que ofrece información sobre la dispersión media de una variable y es siempre mayor o igual que cero.
 
  ## **Gráficos:**
+
+<img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/graficos.png?raw=true"  height="400" width="650" >
 
  * Las opciones del Diagrama de caja se utilizan sólo cuando se han seleccionado varias variables dependientes. Por defecto, se presentan en gráficos distintos las variables dependientes seleccionadas, y para cada una de ellas, en el mimo gráfico, las cajas de los distintos grupos definidos por el factor. 
 
