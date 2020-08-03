@@ -183,7 +183,7 @@ La distribución de una variable viene determinada por los valores que toma esa 
 * Se divide el rango de los datos en un número adecuado de intervalos.
 * Sobre cada intervalo se dibuja un rectángulo cuya ´área es proporcional a la frecuencia (relativa o absoluta) de datos en el intervalo.
 
-<img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/histograma2.gif?raw=true" align="right" height="350" width="600" >
+<img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/histograma2.gif?raw=true" align="right" height="350" width="500" >
 
 
 ## **Aspectos a tener en cuenta para interpretar un histograma**
