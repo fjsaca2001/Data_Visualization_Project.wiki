@@ -39,6 +39,9 @@ Comunicación / visualización de datos: informes por audiencia (comerciales, ma
 
 Los "Grandes datos" se los puede clasificar por procedencia y estructura
 
+<img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/big2.jpg?raw=true" height="200" width="400" >
+
+
 **_Según Procedencia, los datos pueden llegar desde distintas fuentes como:_**
 
 * **Web y Redes Sociales:** información disponible en Internet como contenido Web, generada por los usuarios en su actividad en las redes sociales o información de búsquedas en buscadores.
@@ -109,7 +112,7 @@ Spark ha tenido un gran reconocimiento en el mundo de Big Data debido a su rendi
 
 Los componentes de Spark se muestran en la siguiente ilustración:
 
-![](https://www.paradigmadigital.com/wp-content/uploads/2016/02/4-1.png)
+<img src="https://www.paradigmadigital.com/wp-content/uploads/2016/02/4-1.png"  height="200" width="350" >
 
 ***
 Tal como lo establece (Ilabaca, 2015), Apache Spark se compone de:
@@ -137,6 +140,8 @@ Es un marco distribuido de procesamiento de gráficos de Spark; permite crear op
 Un DataFrame es una abstracción de datos organizados en filas y columnas escritas. Es similar a los datos encontrados en bases de datos relacionales basadas en SQL. Es ampliamente utilizado y útil para procesos de procesamiento complejos que hacen uso de la felixibilidad de su esquema y las operaciones basadas en SQL. (Paula, s.f, p.46)
 
 Hay muchas formas de crear DataFrames, se pueden crear a partir de listas locales, RDD distribuidos o lectura de fuentes de datos así como sentencias tales como *toDF* o *createDataFrame*
+
+<img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/spark-dataframe.png?raw=true"  height="200" width="600" >
 
 
 # Análisis exploratorio de datos 
