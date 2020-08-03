@@ -1,7 +1,11 @@
 # Introducción
-En esta pagina realizaremos análisis estadísticos sobre _Empleo y Subempleo en Ecuador 2019_. Para lo cual se obtuvo datos reales descargados de la pagina oficial del gobierno. 
-## ¿Cuál es la frecuencia de hombres y mujeres existentes en las distintas categorías de nivel de estudio?
-Para esto debemos primero leer los datos y analizar las columnas con las que vamos a trabajar, en este caso seria la rama actividad, después dividiremos los valores del genero que nos resultara hombre y mujer. Los contamos y ordenamos para poder representar la gráfica. 
+En esta sección se presentan los resultados obtenidos a partir de los análisis estadísticos sobre _Empleo y Subempleo en Ecuador 2019_. Para lo cual se obtuvo datos reales descargados de la página oficial del gobierno.
+Las preguntas planteadas fueron las siguientes y los resultados obtenidos se presentan en las gráficas, reflejando así la relevancia de los mismos:
+* ¿Cuál es la frecuencia de hombres y mujeres existentes en las distintas categorías de nivel de estudio?
+¿Cómo se obtuvo?
+Se parte de la lectura los datos y analizar las columnas con las que vamos a trabajar, en este caso, la rama actividad fue la seleccionada y después relacionada con loslos valores del género, hombre y mujer respectivamente. Los datos se cuentan mediante las funcionen que brindan las herramientas utilizadas y se ordenan para poder representar la gráfica.
+
+
 ## Cuál es la actividad a la que se dedican las personas que son de etnia "Indígena"
 Analizamos las columnas con las que vamos a trabajar, seleccionamos solo las filas cuyo valor es Indígena, los agrupamos por la rama de actividad y los contamos. Para visualizar mejor lo ordenamos de manera descendente.
 ## ¿Cuál es la media de edad en cada área?
