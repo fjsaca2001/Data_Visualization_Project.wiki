@@ -1,5 +1,5 @@
 # Big Data
-Con el pasar de los años la tecnología ah ido evolucionando a gran escala, creando programas los cuales pueden estar a nivel mundial como es el caso de 
+Con el pasar de los años la tecnología ha ido evolucionando a gran escala, creando programas los cuales pueden estar a nivel mundial como es el caso de 
 [_**Google**_](https://www.google.com/) con [**_YouTube_**](https://www.youtube.com/), y una gran cadena de aplicaciones que esta posee. Es importante saber que al ser usuarios generamos datos dentro de esa aplicación. Al ser cien usuarios no afectara al sistema, pero si son miles o millones, fue ahí cuando la necesidad de trabajar con grandes cantidades de datos lo cual se denomino **Big Data**
 
 
@@ -37,7 +37,7 @@ Comunicación / visualización de datos: informes por audiencia (comerciales, ma
 
 ## Tipos de Big Data
 
-Los "Grandes datos" se los puede clasificar por procedencia y estructura
+Al Big Data se lo puede clasificar por procedencia y estructura
 
 <img src="https://github.com/fjsaca2001/Data_Visualization_Project/blob/master/images/big2.jpg?raw=true" height="200" width="400" >
 
