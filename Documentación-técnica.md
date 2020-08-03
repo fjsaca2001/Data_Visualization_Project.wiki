@@ -102,4 +102,9 @@ val canton = spark
 ## 3. Unión de los DataFrames
 Como en el punto 2 explicamos que tenemos documentos separados. Llega el momento de unirlos para poder trabajar mejor con los datos y obtener respuestas eficientes.
  
-Para poder unir nuestros documentos _apache_ nos brinda funciones que nos ayudaran y simplifican el trabajo. Primero usamos 
+Para poder unir nuestros documentos _apache_ nos brinda funciones que nos ayudaran y simplifican el trabajo. Primero usamos la función _".join"_ que nos permite unir columnas, Esta función recibe tres parámetros. El DataFrame a unir, la condición con la que se unirá y el tipo de unión a realizar.
+```scala
+val innerProvince = data.join(province, data("provincia") === province("codigoProvincia"), "inner")
+```
+Como podemos observar en el codigo anterior vamos a unir los nombres de las provincias a nuestro DataFrame principal teniendo en cuanta que esto se hará con el código de cada provincia para evitar la inconsistencia de datos.
+
